@@ -1,5 +1,5 @@
 {% set name = "dags" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dags-{{ version }}.tar.gz
-  sha256: e6207466a616e5461843654b2000ad67b2e8e0c020f37d3c359541ddb0797a4b
+  sha256: bdce0eb9214d2c120944dafd9ea4b40fbe46ebfa465e7843b3001ca0ba727790
 
 build:
   noarch: python
